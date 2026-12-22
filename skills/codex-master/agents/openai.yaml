@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Master"
+  short_description: "项目级总控，按前置交付物调度子智能体和执行会话，独立验收并交接"
+  default_prompt: "请用 $codex-master 作为当前项目总控，按依赖委派已授权的工作并核对交付证据。"
